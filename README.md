@@ -1,1 +1,1 @@
-# retail-ops-platform
+# Retail Intelligence Platform
